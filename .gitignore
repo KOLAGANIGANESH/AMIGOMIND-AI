@@ -1,0 +1,58 @@
+# ==============================
+# AmigoMind AI — .gitignore
+# ==============================
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+eggs/
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Environment Variables
+.env
+.env.*
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Data directories (user-generated content)
+data/uploads/*
+data/chroma/*
+data/cache/*
+data/reports/*
+
+# Keep directory structure
+!data/uploads/.gitkeep
+!data/chroma/.gitkeep
+!data/cache/.gitkeep
+!data/reports/.gitkeep
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Distribution
+*.tar.gz
+*.whl
